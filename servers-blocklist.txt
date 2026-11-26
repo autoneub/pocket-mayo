@@ -8,6 +8,10 @@
 ! The Hive
 !
 ||hivebedrock.network^$important
+||geo.hivebedrock.cloud^$important
+||cdn.playhive.com^$important
+||nethernet.playhive.com
+
 !
 !
 ! MinePlex
@@ -36,17 +40,11 @@
 ! Enchanted
 ||play.enchanted.gg^$important
 !
-! DonutSMP
 !
 !
 ! DonutSMP
 !
 ||donutsmp.net^$important
-!
-!
-!
-! MegaSMP
-!
 !
 ! MegaSMP
 !
